@@ -1,4 +1,4 @@
-# Proyecto Final - QA Automation Framework 
+# Proyecto Final - QA Automation Framework
 
 Framework de automatización de pruebas End-to-End (UI) e integración (API REST) desarrollado en **Python**, implementado bajo el patrón de diseño **Page Object Model (POM)** con **Selenium WebDriver** y **Pytest**.
 
@@ -30,3 +30,45 @@ proyecto-final-automation-testing-leonardo-zurias/
 ├── conftest.py                 # Fixtures de WebDriver (Firefox) y hook de screenshots
 ├── pytest.ini                  # Configuración global, marcadores y salida de reportes
 └── requirements.txt            # Dependencias del proyecto
+```
+
+## Tecnologías Utilizadas
+
+* **Python 3.12+**
+* **Selenium WebDriver** (Firefox)
+* **Pytest** (fixtures, parametrización, custom markers `@pytest.mark.ui` y `@pytest.mark.api`)
+* **pytest-html** (reportes visuales autocontenidos)
+* **Requests** (automatización y validación de endpoints REST)
+
+## Instalación y Ejecución
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/zleonardoz/proyecto-final-automation-testing-leonardo-zurias.git
+   cd proyecto-final-automation-testing-leonardo-zurias
+   ```
+
+2. **Instalar dependencias:**
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. **Ejecutar toda la suite de pruebas (UI + API):**
+   ```bash
+   python -m pytest
+   ```
+
+4. **Ejecutar por categoría (opcional):**
+   ```bash
+   python -m pytest -m ui
+   python -m pytest -m api
+   ```
+
+## Reportes y Evidencias
+
+* **Reporte HTML:** Tras finalizar la ejecución, abrir `reports/reporte.html` en cualquier navegador para visualizar el resumen de casos aprobados, tiempos y logs capturados.
+* **Logs:** El historial completo de acciones de cada ejecución se almacena en `logs/execution.log`.
+* **Capturas ante fallos:** Si una prueba de interfaz falla, el hook configurado en `conftest.py` guarda automáticamente una captura con marca de tiempo en `screenshots/`.
+
+---
+**Autor:** Leonardo Zurias
